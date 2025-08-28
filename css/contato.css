@@ -1,0 +1,14 @@
+body {
+    margin-left: 110px;
+    margin-right: 110px;
+}
+
+.botao-contato button {
+    background-color: blue;
+    color: white;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
